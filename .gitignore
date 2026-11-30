@@ -1,0 +1,11 @@
+# course data clone (do not commit raw datasets)
+atml-pa4-datasets/
+# local run outputs
+task1_work/
+__pycache__/
+*.pyc
+kaggle_output/
+task2_work/
+smoke2_work/
+smoke3_work/
+task3_work/
